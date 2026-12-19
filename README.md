@@ -1,28 +1,29 @@
 # Python Code Lab
 
-Interactive Python practice: 16 labs from Beginner to Hard, running real
-Python in the browser (Pyodide), including file I/O in a virtual filesystem.
+16 Python practice labs from Beginner to Hard. The Python runs right in the
+browser, including file reading and writing in a virtual filesystem, so
+there is nothing to install.
 
-https://muse.ai/s/python-code-lab-xnxs736jly25p/OeSqMccZWJrl4b-XdgR5ScX6zr-md3DzGY8JVbPApdQ
+Try it here: https://muse.ai/s/python-code-lab-xnxs736jly25p/OeSqMccZWJrl4b-XdgR5ScX6zr-md3DzGY8JVbPApdQ
 
-> Lab work. I am learning software engineering as a beginner, aiming at
-> freelance contracting work. These are practice exercises, not client work.
+I am learning software engineering as a beginner and Python is my first
+language. These are practice exercises, not client work. I built the lab
+with AI help: I designed the exercises, directed the build, and tested
+every one myself.
 
-> Built with AI assistance — I designed the labs, directed the build, and tested every exercise myself.
+## What is inside
 
-## What's inside
+- Beginner and Easy: variables, loops, conditionals, functions, strings,
+  lists and dictionaries
+- Medium: file reading and writing, CSV handling, error handling, data
+  cleaning
+- Hard: longer multi-step scripting projects
 
-- **Beginner / Easy:** variables, loops, conditionals, functions, strings, lists and dictionaries
-- **Medium:** file reading/writing, CSV handling, error handling, data cleaning
-- **Hard:** multi-step scripting projects
+## Projects at the end
 
-## Contracting-style projects
+- Invoice reporter: reads invoice data and produces a summary report
+- Bakery CSV cleaner: cleans messy CSV sales data into a consistent format
 
-- **Invoice reporter** — reads invoice data and produces a summary report
-- **Bakery CSV cleaner** — cleans messy CSV sales data into a consistent format
-
-## Why
-
-Python is my first language and my contracting track: automation scripts,
-data cleanup, and reporting are the kind of small jobs businesses actually
-pay for. This lab is where I build those reps.
+I picked projects like these on purpose. Automation scripts, data cleanup,
+and reporting are the kind of small jobs businesses actually pay for, and
+freelance contracting is where I want this track to go.
